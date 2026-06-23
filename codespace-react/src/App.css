@@ -1,0 +1,57 @@
+.generos-select {
+  max-width: 380px;
+  margin: 24px 0;
+  font-family: system-ui, sans-serif;
+}
+
+.generos-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.generos-form label {
+  font-weight: 700;
+}
+
+.generos-form input {
+  padding: 10px 12px;
+  border: 1px solid #c0c0c0;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.generos-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border: 1px solid #c0c0c0;
+  border-radius: 8px;
+  max-height: 240px;
+  overflow-y: auto;
+  background: #ffffff;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.generos-list li {
+  padding: 10px 12px;
+  cursor: pointer;
+}
+
+.generos-list li.active,
+.generos-list li:hover {
+  background: #f0f8ff;
+}
+
+.generos-display {
+  margin-top: 16px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  background: #f7f9fc;
+  border: 1px solid #e1e5eb;
+}
+
+.generos-display strong {
+  display: block;
+  margin-bottom: 6px;
+}
